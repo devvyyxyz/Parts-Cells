@@ -5,9 +5,9 @@ the Creature Editor in a separate **Cells** pack tab. The parts appear in the
 existing Mouths, Feet, Weapons, and Eyes & Senses categories.
 
 The mod references parts and the tab icon already supplied by Spore: Galactic
-Adventures; it does not bundle game models or textures. The game stores the
-individual cell-part thumbnails in a different icon group from the Creature
-Editor, so their thumbnails may be missing in the new pages.
+Adventures. It includes the 12 existing Cell-to-Creature thumbnails in the
+Creature Editor's `CreaturePartIcons~` group so the added parts display their
+icons.
 
 ## Requirements
 
