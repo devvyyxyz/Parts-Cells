@@ -1,0 +1,24 @@
+key parent palette_config~!TemplateManifest.prop
+keys validEditorKeys
+	creature_rigblock~!ce_cell_mouth_filter_01
+	creature_rigblock~!ce_cell_mouth_jaw_04
+	creature_rigblock~!ce_cell_mouth_poker_01
+	creature_rigblock~!ce_cell_weapon_spike_02
+	creature_rigblock~!ce_cell_weapon_spike_02-symmetric
+	creature_rigblock~!ce_cell_weapon_chemical_03
+	creature_rigblock~!ce_cell_weapon_electrical_01
+	creature_rigblock~!ce_cell_movement_flagella_03
+	creature_rigblock~!ce_cell_movement_flagella_03-symmetric
+	creature_rigblock~!ce_cell_movement_cilia_04
+	creature_rigblock~!ce_cell_movement_cilia_04-symmetric
+	creature_rigblock~!ce_cell_movement_jet_01
+	creature_rigblock~!ce_cell_sense_eye_01
+	creature_rigblock~!ce_cell_sense_eye_01-symmetric
+	creature_rigblock~!ce_cell_sense_eye_01-center
+	creature_rigblock~!ce_cell_sense_eye_02
+	creature_rigblock~!ce_cell_sense_eye_02-symmetric
+	creature_rigblock~!ce_cell_sense_eye_02-center
+	creature_rigblock~!ce_cell_sense_eye_04
+	creature_rigblock~!ce_cell_sense_eye_04-symmetric
+	creature_rigblock~!ce_cell_sense_eye_04-center
+end

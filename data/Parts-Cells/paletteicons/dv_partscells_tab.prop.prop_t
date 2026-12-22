@@ -1,0 +1,6 @@
+key paletteSetButtonLayout layouts~!0x98F661C7.layout
+key paletteSetButtonIcon celltocreatureparticons~!ce_cell_mouth_filter_01.png
+texts paletteSetName
+	"Cells"
+end
+int32 paletteSetSequenceNumber 1026

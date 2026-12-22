@@ -1,0 +1,6 @@
+keys palettePalettePages
+	creature_editor_palette_pages~!dv_partscells_mouths
+	creature_editor_palette_pages~!dv_partscells_movement
+	creature_editor_palette_pages~!dv_partscells_weapons
+	creature_editor_palette_pages~!dv_partscells_senses
+end

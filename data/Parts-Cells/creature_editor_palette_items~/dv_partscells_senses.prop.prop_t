@@ -1,0 +1,16 @@
+int32s palettePagePartItemColumns
+	0
+	0
+	0
+end
+int32s palettePagePartItemRows
+	0
+	1
+	2
+end
+keys palettePagePartItems
+	creature_rigblock~!ce_cell_sense_eye_02-symmetric
+	creature_rigblock~!ce_cell_sense_eye_01-symmetric
+	creature_rigblock~!ce_cell_sense_eye_04-symmetric
+end
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partscells_senses
