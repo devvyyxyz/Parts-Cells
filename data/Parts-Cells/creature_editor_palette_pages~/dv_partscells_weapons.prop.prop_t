@@ -4,5 +4,5 @@ key paletteCategoryIcon editors_creature~!ce-part-weapon.png
 float palettePageItemMaxPercentageHeight 0.12
 float palettePageItemPercentageWidth 0.25
 key palettePageParentCategory creature_editor_palette_categories~!ce_category_weapons
-uint32 palettePageSequenceNumber 100
+uint32 palettePageSequenceNumber 101
 int32 palettePageSetId hash(dv_partscells_tab)

@@ -29,3 +29,14 @@ Mouths, Feet, Weapons, then Eyes & Senses, and select the **Cells** pack tab
 in each category. Each category should contain three cell-derived parts. Try
 attaching parts, then save and reopen the creature to check that the parts
 persist.
+
+## License
+
+MIT for all original files. Spore/EA assets and game-provided thumbnails
+remain © EA and are not covered by this license.
+
+## AI Usage Disclosure
+
+AI was used to help debug and write small parts of this codebase. You can check the commit history for more information.
+
+All AI models were run locally through GitHub Copilot Chat in Visual Studio Code (VS Code), so no prompts or code were sent to cloud-hosted models.
